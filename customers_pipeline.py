@@ -1,4 +1,4 @@
-print("sales data pipeline started")
+print("customer data analytics  pipeline started")
 customers = ['roshan', 'ravi', 'manasa']
 for customer in customers:
 print(customer)
