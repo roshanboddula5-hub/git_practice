@@ -1,4 +1,4 @@
-print("sales data pipeline started")
+print("conflict data pipeline started")
 customers = ['roshan', 'ravi', 'manasa']
 for customer in customers:
 print(customer)
