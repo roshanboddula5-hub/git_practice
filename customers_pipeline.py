@@ -1,6 +1,6 @@
 print("sales data pipeline started")
 customers = ['roshan', 'ravi', 'manasa']
-for customer in customers;
+for customer in customers:
 print(customer)
 print("customer ETL processing completed")
 
