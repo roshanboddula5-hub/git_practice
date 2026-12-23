@@ -8,5 +8,3 @@ for customer in customers:
 print(customer)
 print("customer ETL processing completed")
 print("temporary ETL pipeline")
-print("temporary test for git revert")
-
